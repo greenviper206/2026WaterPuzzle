@@ -5,9 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+    <script src="waterpuzzle.js"></script>
 </head>
 <body>
     <h1>Water Puzzle Game</h1>
+    <div id="game-info" class="game-area">
+        <p style="color: aqua;">關卡:<span id="level-count">1</span></p>
+        <p>移動次數:</p>
+    </div>
     <div id = "controls">
         <label for="level-select">Choose Level</label>
         <select id = "level-select">
@@ -22,6 +27,10 @@
             <option value="9">Level 9</option>
             <option value="10">Level 10</option>
         </select>
+        <button id = "play-button">PLAY</button>
+    </div>
+    <div id="game-board" class="game-area">
+
     </div>
 </body>
 </html>
